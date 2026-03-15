@@ -1,0 +1,8 @@
+{
+  "name": "Alex",
+  "description": "An AI assistant that sees the world for users, talks back, and creates helpful accessible outputs in real time.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
